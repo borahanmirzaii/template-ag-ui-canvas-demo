@@ -1,5 +1,9 @@
 # AGUI Protocol Demo: Research Canvas, Planner Canvas, and Haiku Canvas
 
+> AG-UI protocol demonstration with Research Canvas, Planner Canvas, and Haiku Canvas. Full-stack example with Next.js frontend and FastAPI backend.
+
+![Template](https://img.shields.io/badge/template-demo-blue?style=flat-square)
+
 This repository is a demonstration of the **AGUI protocol** featuring three interactive demo applications:
 
 - **Research Canvas**: An AI-powered research assistant.
